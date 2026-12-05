@@ -1,0 +1,27 @@
+# Python & Virtualenv
+venv/
+*.py[cod]
+__pycache__/
+*.so
+.Python
+
+# Environment & Local Secrets
+.env
+.env.local
+
+# Django Static & Media
+staticfiles/
+media/
+
+# Windows & OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Temporary files
+*.bat
+cloudflared.exe
+Scan_Me_With_Phone.png
+deploy_ai_data_analyzer.zip
